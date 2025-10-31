@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nokia 3310 Interface</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="fullscreen-btn" class="fullscreen-btn">Enter Fullscreen</button>
+    <div class="container">
+        <div class="phone">
+            <div class="screen">
+                <table id="display"></table>
+            </div>
+            <div class="controls">
+                <div class="dpad">
+                    <button id="up" class="btn">▲</button>
+                    <div class="middle-row">
+                        <button id="left" class="btn">◄</button>
+                        <button id="select" class="btn select">OK</button>
+                        <button id="right" class="btn">►</button>
+                    </div>
+                    <button id="down" class="btn">▼</button>
+                </div>
+                <div class="numpad">
+                    <button class="num-btn" data-num="1">1</button>
+                    <button class="num-btn" data-num="2">2 ABC</button>
+                    <button class="num-btn" data-num="3">3 DEF</button>
+                    <button class="num-btn" data-num="4">4 GHI</button>
+                    <button class="num-btn" data-num="5">5 JKL</button>
+                    <button class="num-btn" data-num="6">6 MNO</button>
+                    <button class="num-btn" data-num="7">7 PQRS</button>
+                    <button class="num-btn" data-num="8">8 TUV</button>
+                    <button class="num-btn" data-num="9">9 WXYZ</button>
+                    <button class="num-btn" data-num="*">*</button>
+                    <button class="num-btn" data-num="0">0</button>
+                    <button class="num-btn" data-num="#">#</button>
+                </div>
+                <div class="action-btns">
+                    <button id="call" class="action-btn">📞 Call</button>
+                    <button id="back" class="action-btn">⬅ Back</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="config.js"></script>
+    <script src="font.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
